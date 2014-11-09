@@ -3,6 +3,4 @@ Welcome to the Minecraft-turtle wiki!
 Here you can read about what you can do with
 your turtles on a wonderful minecraft world!
 
-rest coming soon 
-
-- Rosysk
+ - [The ocean space project wiki](https://github.com/TheDolphins/Minecraft-turtle/wiki/The-ocean-space-project)
