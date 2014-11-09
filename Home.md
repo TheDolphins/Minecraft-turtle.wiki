@@ -5,4 +5,4 @@ your turtles on a wonderful minecraft world!
 
  - [The ocean space project wiki](https://github.com/TheDolphins/Minecraft-turtle/wiki/The-ocean-space-project)
 
-- [Lumerjack wiki] ()
+- [Lumberjack wiki] (https://github.com/TheDolphins/Minecraft-turtle/wiki/Lumberjack)
