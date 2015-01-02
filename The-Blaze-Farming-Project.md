@@ -1,0 +1,2 @@
+  Me and kohsuke recently switched to the gamemode "Easy" instead of the "Peaceful" gamemode.
+When we went to the Nether, we found these fireball shooter monsters. They are called "[Blaze](http://minecraft.gamepedia.com/Blaze)" in minecraft. We found out that they drop "[Blaze Rods](http://minecraft.gamepedia.com/Blaze_Rod)" and Experience.And so, that is why we started A Blaze farm with a spawner.
